@@ -1,0 +1,21 @@
+{
+  "name": "qr-code-bot",
+  "version": "1.0.0",
+  "description": "Telegram QR Code Generator Bot",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "nodemon src/index.js"
+  },
+  "keywords": ["telegram", "qr", "qrcode", "bot"],
+  "author": "KamilKikido",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.64.0",
+    "qrcode": "^1.5.3",
+    "dotenv": "^16.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
